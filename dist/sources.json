@@ -53,24 +53,24 @@
     {
       "name": "niubihu1-1号单仓",
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
-      "sites": 197,
-      "type3": 175,
+      "sites": 198,
+      "type3": 176,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
     {
       "name": "🚀游魂┃哈基米线路",
       "url": "https://www.iyouhun.com/tv/hjm",
-      "sites": 162,
-      "type3": 129,
+      "sites": 163,
+      "type3": 130,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.85
     },
     {
       "name": "哈基米",
       "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
-      "sites": 162,
-      "type3": 129,
+      "sites": 163,
+      "type3": 130,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.85
     },
@@ -155,6 +155,14 @@
       "l2_pass_rate": null
     },
     {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json",
+      "sites": 112,
+      "type3": 112,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "cluntop-box聚合",
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
       "sites": 110,
@@ -169,14 +177,6 @@
       "type3": 69,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.7
-    },
-    {
-      "name": "潇洒",
-      "url": "https://9877.kstore.space/sun.json",
-      "sites": 110,
-      "type3": 110,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
     },
     {
       "name": "🚀游魂┃潇洒线路",
@@ -261,16 +261,32 @@
     {
       "name": "🚀无邪┃王二小线路",
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-      "sites": 98,
-      "type3": 98,
+      "sites": 99,
+      "type3": 99,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "🚀无邪┃王二小备用",
       "url": "https://9280.kstore.vip/newwex.json",
-      "sites": 98,
-      "type3": 98,
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "放牛娃💜线路",
+      "url": "http://tv.999888987.xyz",
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "kstore-wex",
+      "url": "https://9280.kstore.space/wex.json",
+      "sites": 99,
+      "type3": 99,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -439,22 +455,6 @@
       "url": "https://www.iyouhun.com/tv/lns",
       "sites": 37,
       "type3": 36,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "二月红",
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "sites": 34,
-      "type3": 33,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "🚀游魂┃二月红",
-      "url": "https://www.iyouhun.com/tv/eyh",
-      "sites": 34,
-      "type3": 33,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
